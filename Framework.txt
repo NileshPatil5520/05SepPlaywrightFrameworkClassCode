@@ -1,0 +1,8 @@
+pages
+fixtures
+config
+logs
+reports
+screenshots
+testData
+utils
